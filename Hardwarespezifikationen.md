@@ -9,7 +9,7 @@ Um eine Fernbedienung zu bauen und zu nutzen, werden folgende Dinge benötigt:
 
   In unserer Variante haben wir ein selbstgebautes Kabel verwendet
 
-  Weitere Informationen hierzu gibt es in den <Kabelspezifikationen>.
+  Weitere Informationen hierzu gibt es in den [Kabelspezifikationen](https://github.com/SaldTechTeam/rs232fernseher-fernbedienung/wiki/Kabelspezifikationen).
 
 * Eine Stromversorgung für den Arduino
 * Ein paar Jumperkabel
